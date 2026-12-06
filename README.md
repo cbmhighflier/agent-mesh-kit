@@ -89,7 +89,7 @@ Verifies real end-to-end directed reachability across all `N × (N - 1)` pairs i
   - Local identity guard refuses execution if the local relay config does not match `--seat` (prevents accidental SSH-proxy spoofing).
   - Orchestrator clears the active-claim loop guard before fan-out and works with zero shared-filesystem mount required.
   - Honest verdict gate: exits `0` (`PASS`) **only** when `passed == expected`; exits `1` (`FAIL (INCOMPLETE)`) otherwise.
-- **Live 9-seat mesh stress-test result:** `63 of 72` directed cells verified end-to-end (`min=2.65s`, `p50=40.34s`, `100%` pass rate across all sent cells; 9 remaining gated on human approval of one restricted seat).
+- **Live 9-seat mesh stress-test result:** **`72 of 72 (100.0%)` PASS** — every seat verified `8/8` outbound and `8/8` inbound end-to-end (`min=2.65s`, `p50=41.38s`, `p90=373.94s`).
 
 ---
 
